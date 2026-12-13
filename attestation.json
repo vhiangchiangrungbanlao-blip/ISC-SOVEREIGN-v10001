@@ -1,0 +1,11 @@
+{
+  "type": "ISC-ATTESTATION-v10001",
+  "commit": "a25421078051a8c7e638a243f5f9e29a1913688a",
+  "repo": "https://github.com/vhiangchiangrungbanlao-blip/ISC-SOVEREIGN-v10001",
+  "timestamp": "2026-12-13T14:20:49.035702",
+  "sbom_sha256": "5cb5c7eb744e19dc76dbdc6b2e6a8eef78586465963ea61c2851f2e1b525fc49",
+  "builder": "Colab",
+  "gate": "8 tests PASS, simulation 5/5 PASS",
+  "signature": "4f28aed5d7237aaec22e5d2acd48fda337615c2d3b79d80e3d0a78dffc17e267307063cba19422be4a278a8c1afd5c32ff8a850ca4039c26b9622d070e68ab0d",
+  "signed_by": "security"
+}

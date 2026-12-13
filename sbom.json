@@ -1,0 +1,117 @@
+{
+  "generated": "2026-12-13T14:20:49.032711",
+  "files": [
+    {
+      "file": "./.gitignore",
+      "sha256": "3a1ef315acd23651031151c618fef51186f3f3c60bb6938db77498f188c19a0d"
+    },
+    {
+      "file": "./Makefile",
+      "sha256": "47af6f020579e007c5521e640997b569d16e572aac0e369c7cb7d10590cf4007"
+    },
+    {
+      "file": "./README.md",
+      "sha256": "f6aa86729c62fbddb0f794fce950fb111693c56737255228ab016b7f00870221"
+    },
+    {
+      "file": "./gate.py",
+      "sha256": "484ed5c94b5c675db9641563d39c1fd3f971b9c51a916b4336e2d75dd8e41ebe"
+    },
+    {
+      "file": "./layer1_ast/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./layer1_ast/ast_parser.py",
+      "sha256": "d97e11602137b9c23143a51142be323003b9dcbe1458ddd38c799f5d52862462"
+    },
+    {
+      "file": "./layer2_evidence/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./layer2_evidence/sbom_generator.py",
+      "sha256": "aa0d0a0d7ad5e6ca0d805c075385f038d5b2e958fd265d9ccdf22b730f94fa8c"
+    },
+    {
+      "file": "./layer3_witness/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./layer3_witness/witness_engine.py",
+      "sha256": "f87a21bbc8066a5f292c9ce3b476b85f637a4c948cd5a7e5d9092a2517bfc9e3"
+    },
+    {
+      "file": "./layer4_rego/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./layer4_rego/constitution_compiler.py",
+      "sha256": "b14666477a667661d5485a81b4778f678436ef95608e6f272bc733908839b7c4"
+    },
+    {
+      "file": "./layer5_attack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./layer6_console/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./layer6_console/master_console.py",
+      "sha256": "70e80e4cd9ef71415f1885766ce28b43ce735c165f480391c62625a009c55527"
+    },
+    {
+      "file": "./layer7_ai/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./layer7_ai/isc_transformer.py",
+      "sha256": "a2653b3778f43ba2c4fbaaca9caeb303ea75a5b5a477c06b7ac27b97daf9d7c6"
+    },
+    {
+      "file": "./pytest.ini",
+      "sha256": "c993dd7bd048d7f9178a8409fedb903c828cc2ce7dcadb5987a79ed2f4bf3c98"
+    },
+    {
+      "file": "./registry.json",
+      "sha256": "52b84a8016368c6e46a6fbef2d3f9bfa97cc75704934f13bc932f80bc9370d06"
+    },
+    {
+      "file": "./requirements.lock",
+      "sha256": "265b7db743930e02f0321a76d70364d52a4d7d35051fca2b4476c77ecfce78ba"
+    },
+    {
+      "file": "./scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./tests/attack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./tests/attack/test_sbom_tamper.py",
+      "sha256": "c57e29408526b7881fa0f0cd28e9db9d9f44836c46bf3a27bc904b7a3eaebe80"
+    },
+    {
+      "file": "./tests/conftest.py",
+      "sha256": "db382625a1aadd03378872735244cefa0067e7cc51d2e27394ea5f7fae34a7cf"
+    },
+    {
+      "file": "./tests/test_ast_rego.py",
+      "sha256": "d41a408c2ebc0a8652ac9dcf7a03b0eb56edb0d6ceb923503ca321dcaa298d24"
+    },
+    {
+      "file": "./tests/test_gate.py",
+      "sha256": "54c247fd7ef6a48381f2a5b9fdffaf47f2d8fb5f05d782b78644e3d4956723a1"
+    },
+    {
+      "file": "./tests/test_witness.py",
+      "sha256": "e15ef1211ee7647153adb3406da33f12dde9367bbad786b4ceb582e22206a7e7"
+    }
+  ]
+}
