@@ -1,0 +1,17 @@
+{
+  "security": {
+    "pub_hex": "4813eccbaafe7c1ea6762ab63c07fb81eae8f70ad52167cd42a20412c68c87c7",
+    "revoked": false,
+    "owner": "security"
+  },
+  "ethics": {
+    "pub_hex": "45632899b92713e57a6b36c0b9c29d9233cb3695a674b3e132e1101259f8ea3c",
+    "revoked": false,
+    "owner": "ethics"
+  },
+  "tech": {
+    "pub_hex": "fef2abbbee437c462f5d4c6c447e0b6aa8ceb583927dba14774824869cdd7144",
+    "revoked": false,
+    "owner": "tech"
+  }
+}
