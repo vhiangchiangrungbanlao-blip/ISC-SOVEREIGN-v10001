@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.config/
+sample_data/
+*.pyc
+_tmp_*
+leak.txt

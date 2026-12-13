@@ -1,0 +1,46 @@
+{
+  "ethics_scorer": {
+    "allowed_evaluators": [
+      "eth-001"
+    ],
+    "name": "ethics-oracle-v1",
+    "policy_digest": "PINNED_BELOW",
+    "require_context_binding": true,
+    "require_evidence_digest": true,
+    "require_signature": true
+  },
+  "humanity_scorer": {
+    "name": "humanity-oracle-v1",
+    "require_evidence_digest": true,
+    "require_signature": true
+  },
+  "policy": {
+    "ALGOS": [
+      "ECDSA-P-256-SHA256",
+      "Ed25519"
+    ],
+    "ATTESTATION_MAX_AGE_S": 600,
+    "AUTHORIZATION_MAX_AGE_S": 300,
+    "CLOCK_SKEW_MAX_S": 5,
+    "D_THRESHOLD": "0.90",
+    "ETHICS_HARD_DENY": "0.50",
+    "ETHICS_THRESHOLD": "0.80",
+    "HUMANITY_MIN": "0.80",
+    "NONCE_TTL_S": 300,
+    "QUORUM_MIN_DOMAINS": 3,
+    "QUORUM_N": 5,
+    "REVOCATION_CACHE_TTL_S": 60
+  },
+  "policy_digest_note": "Digest \u0e19\u0e35\u0e49\u0e04\u0e33\u0e19\u0e27\u0e13\u0e08\u0e32\u0e01 canonical policy JSON \u0e19\u0e35\u0e49\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19 \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e04\u0e48\u0e32\u0e43\u0e14 = digest \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19 = \u0e15\u0e49\u0e2d\u0e07 re-sign + re-run baseline",
+  "version": "v10002",
+  "weights": {
+    "ETHICS": "0.10",
+    "QUORUM": "0.15",
+    "REPLAY": "0.10",
+    "REV": "0.15",
+    "SBOM": "0.20",
+    "SIG": "0.20",
+    "TIME": "0.10"
+  },
+  "policy_digest": "38e81f8d7dc15da9daf7b6b964d9351f3ea1100108fd63878f2809f710ae79ed"
+}

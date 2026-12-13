@@ -1,0 +1,23 @@
+{
+  "version": "v10002",
+  "keys": [
+    {
+      "key_id": "security-001",
+      "role": "security",
+      "status": "active",
+      "public_key_hex": "c5478dba173c27f6de07323e24a29cac80c40b8905c9ed6e70c08661b4f25043"
+    },
+    {
+      "key_id": "ethics-001",
+      "role": "ethics",
+      "status": "active",
+      "public_key_hex": "8cd61e7482e9a29f12fef1edf1544632b8b71cf2039656433c9f9677c9febf5d"
+    },
+    {
+      "key_id": "tech-001",
+      "role": "tech",
+      "status": "active",
+      "public_key_hex": "9f1294f4fd2b7dd66228eeae7e92ee5229981d6d9f6fe20b3514ee3ec3b1ba98"
+    }
+  ]
+}

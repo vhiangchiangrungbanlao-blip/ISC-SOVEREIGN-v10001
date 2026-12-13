@@ -1,0 +1,12 @@
+{
+  "scripts/verifier_pinned.py": "598c682c1838db5878ba29eea29dbeca369eddb3f63b03825abc38430a79323b",
+  "scripts/verifier_v10002.py": "598c682c1838db5878ba29eea29dbeca369eddb3f63b03825abc38430a79323b",
+  "policy.json": "c68e67ad699aa61abd0643624341af5a8147efd78a4d43401b7ab062ea81123e",
+  "tests/attack/test_attack_real.py": "4f0512aafcc71c60989cfee56cecea1248916b5aa02745dde3190104aded0607",
+  "tests/conftest.py": "1b3d7d4e019c543aadbbe7b39646ed0506e293dce839ef92fdaef1bbae9b39c0",
+  "pre_push_scan.py": "1eb8b73c93ae08062bdb786855193f0c9a23c0de18b80d47c70e7d282fae56c6",
+  "pytest": "22 passed",
+  "verifier": "SELFTEST 6/6 D=0.9358",
+  "policy_digest": "38e81f8d7dc15da9daf7b6b964d9351f3ea1100108fd63878f2809f710ae79ed",
+  "scan": "CLEAN"
+}
