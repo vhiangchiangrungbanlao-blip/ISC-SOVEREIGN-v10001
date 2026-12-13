@@ -1,0 +1,15 @@
+{
+  "version": "REVOCATION-v1",
+  "updated": "2026-12-13T14:35:31.866069",
+  "revoked": [],
+  "rotation_policy": {
+    "rule": "Key \u0e2b\u0e25\u0e38\u0e14 -> Revoke \u0e17\u0e31\u0e19\u0e17\u0e35 + \u0e2a\u0e23\u0e49\u0e32\u0e07 Key \u0e43\u0e2b\u0e21\u0e48 + \u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15 Registry + \u0e40\u0e0b\u0e47\u0e19 Attestation \u0e43\u0e2b\u0e21\u0e48",
+    "quorum_needed": 2,
+    "witnesses": [
+      "security",
+      "ethics",
+      "tech"
+    ]
+  },
+  "how_to_revoke": "1. \u0e40\u0e1e\u0e34\u0e48\u0e21 pub_hex \u0e17\u0e35\u0e48\u0e2b\u0e25\u0e38\u0e14\u0e40\u0e02\u0e49\u0e32 revoked 2. \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19 status \u0e43\u0e19 registry \u0e40\u0e1b\u0e47\u0e19 revoked 3. Push + \u0e40\u0e0b\u0e47\u0e19 Attestation \u0e43\u0e2b\u0e21\u0e48"
+}
