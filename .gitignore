@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 .pytest_cache/
 .config/
@@ -5,3 +6,15 @@ sample_data/
 *.pyc
 _tmp_*
 leak.txt
+=======
+.venv/
+__pycache__/
+*.pyc
+reports/
+.tmp_extract/
+.backup_extract/
+*_private.pem
+*private*.pem
+ISC-KEYS-PRIVATE/
+.env
+>>>>>>> origin/main
